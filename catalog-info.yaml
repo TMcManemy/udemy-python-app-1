@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: udemy-python-app-1
+  description: Python app for Udemy training
+  annotations:
+    github.com/project-slug: TMcManemy/udemy-python-app-1
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
